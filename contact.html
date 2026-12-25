@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="ja">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <meta content="地域ロボット工房の活動、見学・参加、技術、連携・取材などに関するお問い合わせ。" name="description"/>
+  <meta content="#8edad3" name="theme-color"/>
+  <meta content="noindex, nofollow" name="robots"/>
+  <title>
+   お問い合わせ | 地域ロボット工房
+  </title>
+  <link href="images/favicon.svg" rel="icon" type="image/svg+xml"/>
+  <link href="style.css?v=2" rel="stylesheet"/>
+  <script defer="" src="config.js?v=2">
+  </script>
+  <script defer="" src="script.js?v=2">
+  </script>
+ </head>
+ <body>
+  <a class="skip-link" href="#main">
+   本文へ移動
+  </a>
+  <header class="site-header">
+   <div class="container header-inner">
+    <a class="site-logo" href="index.html">
+     地域ロボット工房
+     <span>
+      REGIONAL ROBOT WORKSHOP
+     </span>
+    </a>
+    <nav aria-label="メインメニュー">
+     <a href="news/index.html">
+      お知らせ
+     </a>
+     <a href="activities/index.html">
+      活動風景
+     </a>
+     <a aria-current="page" href="contact.html">
+      お問い合わせ
+     </a>
+    </nav>
+   </div>
+  </header>
+  <main id="main">
+   <section class="page-head">
+    <div class="container">
+     <nav aria-label="パンくずリスト" class="breadcrumb">
+      <a href="index.html">
+       トップ
+      </a>
+      <span aria-hidden="true">
+       /
+      </span>
+      <span aria-current="page">
+       お問い合わせ
+      </span>
+     </nav>
+     <p class="eyebrow">
+      REGIONAL ROBOT WORKSHOP
+     </p>
+     <h1>
+      お問い合わせ
+     </h1>
+     <p class="page-lead">
+      活動についてのご質問やご相談をお寄せください。
+     </p>
+    </div>
+   </section>
+   <section class="section contact-detail">
+    <div class="container contact-inner">
+     <div class="contact-guide">
+      <h2>
+       お問い合わせの流れ
+      </h2>
+      <ol class="steps">
+       <li>
+        <strong>
+         入力
+        </strong>
+        <p>
+         お名前・メールアドレス・ご用件・内容を入力します。
+        </p>
+       </li>
+       <li>
+        <strong>
+         確認
+        </strong>
+        <p>
+         送信前に、入力された内容をご確認ください。
+        </p>
+       </li>
+       <li>
+        <strong>
+         送信
+        </strong>
+        <p>
+         送信受付が完了すると、画面に結果が表示されます。
+        </p>
+       </li>
+      </ol>
+      <h2>
+       ご利用にあたって
+      </h2>
+      <p>
+       返信に必要な情報のみご入力ください。見学・参加等の可否は運営者の確認後に決まります。
+      </p>
+      <a class="text-link" href="privacy.html">
+       個人情報の取り扱い →
+      </a>
+     </div>
+     <form aria-describedby="contact-availability" autocomplete="on" class="contact-form" id="contact-form" method="post">
+      <p class="availability" id="contact-availability" role="status">
+       お問い合わせの受付状況を確認しています。
+      </p>
+      <p class="form-note">
+       「必須」の項目はすべて入力してください。
+      </p>
+      <div class="form-field">
+       <label for="name">
+        お名前
+        <span class="required">
+         必須
+        </span>
+       </label>
+       <input autocomplete="name" id="name" maxlength="100" name="name" placeholder="例：山田 太郎" required=""/>
+      </div>
+      <div class="form-field">
+       <label for="organization">
+        所属・団体名
+        <span class="optional">
+         任意
+        </span>
+       </label>
+       <input autocomplete="organization" id="organization" maxlength="150" name="organization" placeholder="例：〇〇大学、〇〇株式会社"/>
+      </div>
+      <div class="form-field">
+       <label for="email">
+        メールアドレス
+        <span class="required">
+         必須
+        </span>
+       </label>
+       <input autocomplete="email" id="email" maxlength="254" name="email" placeholder="example@example.com" required="" type="email"/>
+      </div>
+      <div class="form-field">
+       <label for="category">
+        ご用件
+        <span class="required">
+         必須
+        </span>
+       </label>
+       <select id="category" name="category" required="">
+        <option value="">
+         選択してください
+        </option>
+        <option>
+         活動について
+        </option>
+        <option>
+         見学・参加について
+        </option>
+        <option>
+         技術・製作について
+        </option>
+        <option>
+         連携・取材について
+        </option>
+        <option>
+         Webサイトについて
+        </option>
+        <option>
+         その他
+        </option>
+       </select>
+      </div>
+      <div class="form-field">
+       <label for="message">
+        お問い合わせ内容
+        <span class="required">
+         必須
+        </span>
+       </label>
+       <textarea id="message" maxlength="2000" name="message" placeholder="ご質問やご相談の内容をご記入ください。" required="" rows="7"></textarea>
+       <div class="field-hint">
+        <span>
+         機密情報や不要な個人情報の記載はお控えください。
+        </span>
+        <span id="char-count">
+         0 / 2000
+        </span>
+       </div>
+      </div>
+      <div aria-hidden="true" class="honeypot">
+       <label for="gotcha">
+        この項目は入力しないでください
+       </label>
+       <input autocomplete="off" id="gotcha" name="_gotcha" tabindex="-1"/>
+      </div>
+      <label class="consent">
+       <input id="consent" name="consent" required="" type="checkbox" value="同意"/>
+       <span>
+        <a href="privacy.html" rel="noopener" target="_blank">
+         個人情報の取り扱い（別タブ）
+        </a>
+        を確認し、同意します。
+       </span>
+      </label>
+      <button class="button" disabled="" id="review-button" type="submit">
+       入力内容を確認する
+       <span aria-hidden="true">
+        →
+       </span>
+      </button>
+      <p aria-live="polite" class="form-status" hidden="" id="form-status" role="status">
+      </p>
+      <noscript>
+       <p class="form-note">
+        送信にはJavaScriptを有効にしてください。
+       </p>
+      </noscript>
+      <dialog aria-labelledby="review-title" id="review-dialog">
+       <h2 id="review-title">
+        入力内容の確認
+       </h2>
+       <p>
+        以下の内容で送信します。よろしければ「送信する」を押してください。
+       </p>
+       <dl class="review-data" id="review-data">
+       </dl>
+       <p aria-live="polite" class="form-status" hidden="" id="review-status" role="status">
+       </p>
+       <div class="dialog-actions">
+        <button class="button secondary" id="edit-button" type="button">
+         入力に戻る
+        </button>
+        <button class="button" id="send-button" type="button">
+         送信する
+        </button>
+       </div>
+      </dialog>
+     </form>
+    </div>
+   </section>
+   <section class="section faq-section">
+    <div class="container narrow">
+     <p class="eyebrow">
+      FAQ
+     </p>
+     <h2>
+      よくあるご質問
+     </h2>
+     <details class="faq-item">
+      <summary>
+       見学や参加について相談できますか？
+      </summary>
+      <p>
+       「見学・参加について」を選択し、ご希望の内容や日程を記載してください。実施の可否や日程は個別の確認が必要です。
+      </p>
+     </details>
+     <details class="faq-item">
+      <summary>
+       技術的な質問や連携・取材の相談はできますか？
+      </summary>
+      <p>
+       ご用件を選び、対象となる活動や相談内容を具体的にご記入ください。
+      </p>
+     </details>
+     <details class="faq-item">
+      <summary>
+       送信した内容を訂正したい場合は？
+      </summary>
+      <p>
+       送信済みの内容を訂正する場合は、同じメールアドレスで、前回のご用件と訂正内容を記載してください。
+      </p>
+     </details>
+     <details class="faq-item">
+      <summary>
+       返信が届かない場合は？
+      </summary>
+      <p>
+       入力したメールアドレスに誤りがなかったか、迷惑メールフォルダに振り分けられていないかをご確認ください。受付状況は運営者にご確認ください。
+      </p>
+     </details>
+    </div>
+   </section>
+  </main>
+  <footer class="site-footer">
+   <div class="container footer-inner">
+    <a class="site-logo" href="index.html">
+     地域ロボット工房
+    </a>
+    <nav aria-label="フッターメニュー">
+     <a href="news/index.html">
+      お知らせ
+     </a>
+     <a href="activities/index.html">
+      活動風景
+     </a>
+     <a href="contact.html">
+      お問い合わせ
+     </a>
+     <a href="privacy.html">
+      個人情報の取り扱い
+     </a>
+    </nav>
+    <small>
+     © 地域ロボット工房
+    </small>
+   </div>
+  </footer>
+ </body>
+</html>
